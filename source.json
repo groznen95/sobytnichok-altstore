@@ -48,12 +48,12 @@
       ],
       "versions": [
         {
-          "version": "1.1.8",
-          "buildVersion": "10",
-          "date": "2026-10-14",
-          "localizedDescription": "Можно пожаловаться на новость сообщества. Заголовки вкладок теперь по центру — раньше прилипали к краю.",
-          "downloadURL": "https://groznen95.github.io/sobytnichok-altstore/releases/Sobytnichok-1.1.8.ipa",
-          "size": 3010664,
+          "version": "1.2.1",
+          "buildVersion": "13",
+          "date": "2026-11-27",
+          "localizedDescription": "ну мы и разогнались — теперь в СобытНичок можно зайти через Яндекс ID в одно касание, без всяких паролей. ещё завезли прогнозы исходов и картинку для сторис, посылки по трек-номеру, Telegram в профиле, календарь и экран поддержки — а после регистрации сразу предложим темы, чтобы подписки не пустовали. и да, у приложения новая иконка.",
+          "downloadURL": "https://groznen95.github.io/sobytnichok-altstore/releases/Sobytnichok-1.2.1.ipa",
+          "size": 3727955,
           "minOSVersion": "17.0"
         }
       ],
@@ -63,11 +63,11 @@
         ],
         "privacy": {}
       },
-      "version": "1.1.8",
-      "versionDate": "2026-10-14",
-      "versionDescription": "Можно пожаловаться на новость сообщества. Заголовки вкладок теперь по центру — раньше прилипали к краю.",
-      "downloadURL": "https://groznen95.github.io/sobytnichok-altstore/releases/Sobytnichok-1.1.8.ipa",
-      "size": 3010664,
+      "version": "1.2.1",
+      "versionDate": "2026-11-27",
+      "versionDescription": "ну мы и разогнались — теперь в СобытНичок можно зайти через Яндекс ID в одно касание, без всяких паролей. ещё завезли прогнозы исходов и картинку для сторис, посылки по трек-номеру, Telegram в профиле, календарь и экран поддержки — а после регистрации сразу предложим темы, чтобы подписки не пустовали. и да, у приложения новая иконка.",
+      "downloadURL": "https://groznen95.github.io/sobytnichok-altstore/releases/Sobytnichok-1.2.1.ipa",
+      "size": 3727955,
       "minOSVersion": "17.0",
       "screenshotURLs": [
         "https://groznen95.github.io/sobytnichok-altstore/assets/screenshots/01-catalog.png",
